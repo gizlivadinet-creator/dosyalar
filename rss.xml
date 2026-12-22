@@ -5,7 +5,7 @@
     <link>https://gizlivadinet-creator.github.io/dosyalar/</link>
     <description>Latest official Apple IPSW firmware downloads (iOS, iPadOS, watchOS, tvOS, audioOS, visionOS, macOS) via ipsw.me API</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:35:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:52:19 +0000</lastBuildDate>
     <atom:link href="https://gizlivadinet-creator.github.io/dosyalar/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Developer Transition Kit - Firmware 11.2.3 (20D91)</title>
@@ -1214,7 +1214,7 @@ Platform: Firmware
 Version: 27.3.1
 Build: 26C91
 Size: 23.96 GB
-SHA1: 
+SHA1: 5069a448777fa91c545c0175efa9fae459804ea1
 Signed by Apple: Yes
 Download: https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw</description>
       <link>https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw</link>
